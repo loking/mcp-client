@@ -2,6 +2,8 @@
 
 Easy installation and setup of i18n-agent MCP client for AI development environments.
 
+[![i18n Agent MCP server](https://glama.ai/mcp/servers/loking/mcp-client/badges/card.svg)](https://glama.ai/mcp/servers/loking/mcp-client)
+
 ## Quick Start
 
 Install the MCP client for your preferred AI development environment:
